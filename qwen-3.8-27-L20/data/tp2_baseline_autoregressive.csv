@@ -1,0 +1,5 @@
+# 无投机基线，风扇已接管（同热工况），max_tokens=4096, ignore_eos, unique prefix
+input_tokens,ttft_s,decode_tok_s,e2e_tok_s,total_s,accept_length,total_tokens
+379,0.466,31.3,31.2,131.21,0,4096
+13975,13.510,31.1,28.2,145.14,0,4096
+38972,36.217,30.0,23.7,172.74,0,4096
